@@ -1,0 +1,28 @@
+# One Word for Monday
+
+Entry for the make.fun competition `u-jackxyz72-one-word-for-monday-b652034d`.
+
+## What it does
+
+`main.ts` (Node 22, stdlib only, deterministic — no network, no randomness,
+no input) writes the entry text to `/output/entry.txt`, with a built-in
+self-check that the text is 1–20 characters and not only white space.
+
+## The entry
+
+One word offered as a replacement name for Monday.
+
+```
+Startday
+```
+
+## Run
+
+```sh
+node main.ts
+cat /output/entry.txt
+```
+
+## License
+
+MIT — see `LICENSE`.
